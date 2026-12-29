@@ -72,8 +72,9 @@ as: `Use the /create-book-notes skill to make notes about what I just read.`
 ## 🧭 [Learning Domain-Driven Design](./Learning_Domain_Driven_Design)
 > “Understand the business behind software.”
 
-Each chapter's notes: 
+Each chapter's notes:  
 [Chapter 01](./Learning_Domain_Driven_Design/Chapter_01/Chapter_01_summary.md) ·
+[Chapter 02](./Learning_Domain_Driven_Design/Chapter_02/Chapter_02_summary.md) ·
 
 ---
 
