@@ -76,6 +76,7 @@ Each chapter's notes:
 [Chapter 01](./Learning_Domain_Driven_Design/Chapter_01/Chapter_01_summary.md) ·
 [Chapter 02](./Learning_Domain_Driven_Design/Chapter_02/Chapter_02_summary.md) ·
 [Chapter 03](./Learning_Domain_Driven_Design/Chapter_03/Chapter_03_summary.md) ·
+[Chapter 04](./Learning_Domain_Driven_Design/Chapter_04/Chapter_04_summary.md)
 
 ---
 
